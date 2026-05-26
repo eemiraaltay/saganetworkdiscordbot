@@ -1,6 +1,6 @@
-# SagaNetwork Minecraft Sunucu Yönetim Botu
+# Pterodactyl Minecraft Sunucu Yönetim Botu
 
-Bu Discord botu, **SagaNetwork** panelindeki Minecraft sunucunuzu Discord üzerinden yönetmenizi sağlar. API tabanlı çalışır ve kaynak tüketmez.
+Bu Discord botu, **Pterodactyl** panelindeki Minecraft sunucunuzu Discord üzerinden yönetmenizi sağlar. API tabanlı çalışır ve kaynak tüketmez.
 
 ## Özellikler
 - **Tam Kontrol:** Başlat, durdur, yeniden başlat ve kill komutları.
